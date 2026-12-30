@@ -1,0 +1,11 @@
+<resources>
+    <color name="icon_bg">#0C1118</color>
+    <string name="app_name">壁紙シャッフル</string>
+    <string name="description">画面を消すたびに、お気に入りの風景を一枚ずつ。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C1118</item>
+        <item name="android:windowSplashScreenBackground">#0C1118</item>
+        <item name="android:colorAccent">#92EAD4</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
